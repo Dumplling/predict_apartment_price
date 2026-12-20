@@ -1,0 +1,68 @@
+h1{
+    text-align: center;
+}
+.strike{
+    text-decoration: line-through;
+}
+body {
+  margin: 0;
+  padding: 32px 24px 80px;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #e8f1ff;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(80, 200, 255, 0.18), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(160, 80, 255, 0.22), transparent 45%),
+    linear-gradient(135deg, #0b1020 0%, #12233b 50%, #070a14 100%);
+  background-attachment: fixed;
+}
+.input{
+    left: 20%;
+    margin: 15px;
+    padding: 15px 20px;
+    background-color: rgb(87, 109, 233);
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 200px;
+    box-sizing: border-box;
+    transition: 0.5s;
+    font-size: 110%;
+}   
+.input:hover{
+    background: rgb(153, 255, 127);
+}
+hr {
+  border-top: 2px solid rgb(23, 5, 125);
+}
+.button_predict{
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: rgb(160, 72, 255);
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 200px;
+    height: 60px;
+    transition: 0.5s;
+    text-align: center;
+    position: absolute;
+    top: 57%;
+    left: 43%;
+    font-size: 115%;
+}
+
+.button_predict:hover{
+    background: rgb(98, 155, 231);
+}
+.result {
+  margin: 10px;
+  padding: 10px 15px;
+  background-color: rgb(190, 245, 255);
+  border: 2px solid black;
+  border-radius: 15px;
+  min-height: 20px;
+  min-width: 300px;
+  position: absolute;
+  top: 69%;
+  left: 38.5%;
+  font-size: 110%;
+}

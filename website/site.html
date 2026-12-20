@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index_script.js" defer></script>
+    <meta charset="utf-8" />
+    <title>Цена квартиры</title>
+  </head>
+
+  <body>
+    <h1>Узнать цену квартиры <span class="strike">быстро</span> </h1>
+    <form id="predict-form" method="post">
+      <div>
+
+      <label for="city_name">Название города:</label>
+      <select id="city" class="input" name="city_name" required>
+        <option value="Moscow">Москва</option>
+        <option value="Saint Petersburg">Санкт-Петербург</option>
+        <option value="Volgograd">Волгоград</option>
+        <option value="Kazan">Казань</option>
+        <option value="Yekaterinburg">Екатеринбург</option>
+        <option value="Omsk">Омск</option>
+        <option value="Voronezh">Воронеж</option>
+        <option value="Novosibirsk">Новосибирск</option>
+        <option value="Krasnoyarsk">Красноярск</option>
+        <option value="Nizhny Novgorod">Нижний Новгород</option>
+        <option value="Krasnodar">Краснодар</option>
+        <option value="Samara">Самара</option>
+        <option value="Rostov-on-Don">Ростов-на-Дону</option>
+        <option value="Perm">Пермь</option>
+        <option value="Chelyabinsk">Челябинск</option>
+        <option value="Ufa">Уфа</option>
+      </select>
+
+      <label for="distance_metro">Расстояние до метро (м):</label>
+      <input id="metro_dist" class="input" type="number" name="distance_metro" value="45000" required>
+      
+      <label for="distance_city_center">Расстояние до центра города (м):</label>
+      <input id="center_dist" class="input" type="number" name="distance_city_center" required>
+      
+      </div>
+
+      <hr>
+
+      <div>
+
+      <label for="bus_stops">Количество остановок рядом:</label>
+      <input id="stops" class="input" type="number" name="bus_stops" required>
+
+      <label for="house_year">Год постройки дома:</label>
+      <input id="year" class="input" type="number" name="house_year" required>
+
+      <label for="rooms">Количество комнат:</label>
+      <input id="rooms_amount" class="input" type="number" name="rooms" required>
+
+      </div>
+
+      <hr>
+
+      <div>
+      
+      <label for="floor">Этаж квартиры:</label>
+      <input id="floor_flat" class="input" type="number" name="floor" required>
+
+      <label for="total_floor">Этажность дома:</label>
+      <input id="total_floors" class="input" type="number" name="total_floor" required>
+
+      <label for="has_metro">Наличие метро:</label>
+      <select id="metro01" class="input" name="has_metro" required>
+        <option value="1">Да</option>
+        <option value="0">Нет</option>
+      </select>
+      
+      <label for="remont">Ремонт:</label>
+      <select id="rem" class="input" name="remont" required multiple size="1">
+        <option value="cosmetic">Косметический</option>
+        <option value="design">Дизайнерский</option>
+        <option value="euro">Евро</option>
+        <option value="no">Нет</option>
+      </select>
+      
+      </div>
+
+      <hr>
+      <input id="but_pred" class="button_predict" type="submit" value="Узнать цену">
+    </form>
+
+    <div id="result" class="result"></div>
+
+  </body>
+</html>
